@@ -88,6 +88,7 @@
     <a href="skills.html">Skills</a>
     <a href="projects.html">Projects</a>
     <a href="experience.html">Experience</a>
+    <a href="resume.html">Resume</a>
     <a href="contact.html" class="active">Contact</a>
   </div>
 
@@ -112,22 +113,22 @@
           </p>
 
           <div style="margin-bottom:28px">
-            <a href="mailto:your.email@udmercy.edu" class="c-link">
+            <a href="#" class="c-link" id="email-link">
               <div class="c-icon">✉</div>
-              <div class="c-text">your.email@udmercy.edu</div>
+              <div class="c-text" id="email-text">Loading email…</div>
             </a>
             <a href="https://linkedin.com/in/yourprofile" target="_blank" class="c-link">
               <div class="c-icon" style="font-family:var(--mono);font-size:.65rem">in</div>
               <div class="c-text">linkedin.com/in/yourprofile</div>
             </a>
-            <a href="https://github.com/YourUsername" target="_blank" class="c-link">
+            <a href="https://github.com/MohamedK14" target="_blank" class="c-link">
               <div class="c-icon">⌥</div>
-              <div class="c-text">github.com/YourUsername</div>
+              <div class="c-text">github.com/MohamedK14</div>
             </a>
-            <a href="#" class="c-link">
+            <div class="c-link" style="cursor:default">
               <div class="c-icon">📍</div>
               <div class="c-text">Ann Arbor, MI — Open to Remote</div>
-            </a>
+            </div>
           </div>
 
           <div class="avail">
@@ -138,26 +139,27 @@
 
         <!-- Right: form -->
         <div>
-          <div class="cf">
+          <form class="cf" id="contact-form" action="https://formspree.io/f/mdaqqjrj" method="POST">
+            <input type="hidden" name="_subject" value="Portfolio contact form"/>
             <div>
               <label>Your Name</label>
-              <input type="text" id="cf-name" placeholder="Jane Smith"/>
+              <input type="text" id="cf-name" name="name" placeholder="Jane Smith"/>
             </div>
             <div>
               <label>Email Address</label>
-              <input type="email" id="cf-email" placeholder="jane@company.com"/>
+              <input type="email" id="cf-email" name="email" placeholder="jane@company.com"/>
             </div>
             <div>
               <label>Message</label>
-              <textarea id="cf-msg" placeholder="Hi Mohamed, I'd like to discuss..."></textarea>
+              <textarea id="cf-msg" name="message" placeholder="Hi Mohamed, I'd like to discuss..."></textarea>
             </div>
             <button
+              type="submit"
               class="btn btn-amber"
-              onclick="handleSend(this)"
               style="border:none;cursor:pointer;align-self:flex-start">
               Send Message
             </button>
-          </div>
+          </form>
         </div>
 
       </div>
@@ -177,22 +179,53 @@
       document.getElementById('mobileMenu').style.display = menuOpen ? 'flex' : 'none';
     }
 
-    function handleSend(btn) {
+    /* Assemble email at runtime so plain-text scrapers reading the HTML source can't harvest it */
+    const contactEmail = 'lkourouma820' + '@' + 'gmail.com';
+    document.getElementById('email-link').href = 'mailto:' + contactEmail;
+    document.getElementById('email-text').textContent = contactEmail;
+
+    document.getElementById('contact-form').addEventListener('submit', async function(ev) {
+      ev.preventDefault();
+      const form = ev.target;
+      const btn = form.querySelector('button[type="submit"]');
       const n = document.getElementById('cf-name').value.trim();
       const e = document.getElementById('cf-email').value.trim();
+      const m = document.getElementById('cf-msg').value.trim();
+
       if (!n || !e) {
         btn.textContent = '⚠ Fill in name & email first';
         btn.style.background = 'var(--rose)';
         setTimeout(() => { btn.textContent = 'Send Message'; btn.style.background = ''; }, 2500);
         return;
       }
-      btn.textContent = '✓ Message Sent!';
-      btn.style.background = 'var(--teal)'; btn.style.color = 'var(--bg)';
+
+      btn.textContent = 'Sending…';
+
+      try {
+        const res = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' }
+        });
+        if (!res.ok) throw new Error('Form service unavailable');
+
+        btn.textContent = '✓ Message Sent!';
+        btn.style.background = 'var(--teal)'; btn.style.color = 'var(--bg)';
+        form.reset();
+      } catch (err) {
+        /* Formspree not reachable yet (e.g. form ID not set up) — fall back to opening the visitor's email client */
+        const subject = encodeURIComponent('Portfolio contact from ' + n);
+        const body = encodeURIComponent(m + '\n\n— ' + n + ' (' + e + ')');
+        window.location.href = 'mailto:' + contactEmail + '?subject=' + subject + '&body=' + body;
+        btn.textContent = '✓ Opening your email client…';
+        btn.style.background = 'var(--teal)'; btn.style.color = 'var(--bg)';
+      }
+
       setTimeout(() => {
         btn.textContent = 'Send Message';
         btn.style.background = ''; btn.style.color = '';
       }, 3000);
-    }
+    });
   </script>
 </body>
 </html>
