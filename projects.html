@@ -115,6 +115,7 @@
 
     @media (max-width: 800px) {
       .lang-row, .proj-type-tag { display: none; }
+      .proj-item.open .proj-body { max-height: 1000px; }
     }
   </style>
 </head>
@@ -150,7 +151,7 @@
 
       <div class="pg-label">Projects</div>
       <h1 class="pg-title">What I've <em>Built</em></h1>
-      <p class="proj-intro"><span>▸ Click any bar</span> to expand it. GitHub link is at the bottom of each.</p>
+      <p class="proj-intro"><span>▸ Click any bar</span> to expand it. Links are at the bottom where available.</p>
 
       <div class="proj-list">
 
@@ -158,6 +159,47 @@
         <div class="proj-item" id="p1">
           <div class="proj-bar" onclick="toggleP('p1')">
             <span class="proj-idx">01</span>
+            <span class="proj-tname">Stepwise — Full-Stack Learning Platform</span>
+            <span class="proj-feat">Featured</span>
+            <span class="proj-type-tag">Full Stack</span>
+            <div class="lang-row"><span class="ltag">Node.js</span><span class="ltag">Express</span><span class="ltag">PostgreSQL</span></div>
+            <span class="proj-chev">▾</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-content">
+              <p class="proj-desc">Built and deployed a learning platform where teachers create courses, lessons, and quizzes, and students track their progress. Designed a 10-table database and REST API with role-based access, XSS protection, and server-side grading. The demo may take up to a minute to wake up.</p>
+              <div class="proj-footer">
+                <div class="proj-tags"><span class="ptag">Node.js</span><span class="ptag">Express</span><span class="ptag">PostgreSQL</span><span class="ptag">JWT</span><span class="ptag">REST API</span><span class="ptag">Render</span></div>
+                <a href="https://stepwise-3gs5.onrender.com" target="_blank" class="proj-gh">▶ Live Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 02 -->
+        <div class="proj-item" id="p2">
+          <div class="proj-bar" onclick="toggleP('p2')">
+            <span class="proj-idx">02</span>
+            <span class="proj-tname">DSA Lab — Interactive Data Structures Site</span>
+            <span class="proj-type-tag">Web / Education</span>
+            <div class="lang-row"><span class="ltag">HTML</span><span class="ltag">CSS</span><span class="ltag">JS</span></div>
+            <span class="proj-chev">▾</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-content">
+              <p class="proj-desc">An interactive site for learning data structures by doing. Animates 9 data structures and 5 sorting algorithms step by step, including AVL and red-black tree rotations and BFS/DFS, with no external libraries.</p>
+              <div class="proj-footer">
+                <div class="proj-tags"><span class="ptag">JavaScript</span><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">Data Structures</span><span class="ptag">Algorithms</span><span class="ptag">SVG</span></div>
+                <a href="https://github.com/MohamedK14/dsa-lab" target="_blank" class="proj-gh">⌥ GitHub</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 03 -->
+        <div class="proj-item" id="p3">
+          <div class="proj-bar" onclick="toggleP('p3')">
+            <span class="proj-idx">03</span>
             <span class="proj-tname">Real-Time Aircraft Tracking System</span>
             <span class="proj-feat">Featured</span>
             <span class="proj-type-tag">Full Stack</span>
@@ -175,10 +217,10 @@
           </div>
         </div>
 
-        <!-- 02 -->
-        <div class="proj-item" id="p2">
-          <div class="proj-bar" onclick="toggleP('p2')">
-            <span class="proj-idx">02</span>
+        <!-- 04 -->
+        <div class="proj-item" id="p4">
+          <div class="proj-bar" onclick="toggleP('p4')">
+            <span class="proj-idx">04</span>
             <span class="proj-tname">AI Language Practice Web App</span>
             <span class="proj-type-tag">AI / Web</span>
             <div class="lang-row"><span class="ltag">Flask</span><span class="ltag">JS</span><span class="ltag">spaCy</span></div>
@@ -195,10 +237,10 @@
           </div>
         </div>
 
-        <!-- 03 -->
-        <div class="proj-item" id="p3">
-          <div class="proj-bar" onclick="toggleP('p3')">
-            <span class="proj-idx">03</span>
+        <!-- 05 -->
+        <div class="proj-item" id="p5">
+          <div class="proj-bar" onclick="toggleP('p5')">
+            <span class="proj-idx">05</span>
             <span class="proj-tname">Connect Four — Minimax + Alpha-Beta Pruning</span>
             <span class="proj-type-tag">AI / Game</span>
             <div class="lang-row"><span class="ltag">C++</span><span class="ltag">AI</span></div>
@@ -218,10 +260,10 @@
           </div>
         </div>
 
-        <!-- 04 -->
-        <div class="proj-item" id="p4">
-          <div class="proj-bar" onclick="toggleP('p4')">
-            <span class="proj-idx">04</span>
+        <!-- 06 -->
+        <div class="proj-item" id="p6">
+          <div class="proj-bar" onclick="toggleP('p6')">
+            <span class="proj-idx">06</span>
             <span class="proj-tname">3×3 Sliding Puzzle Solver — A* Algorithm</span>
             <span class="proj-type-tag">AI / Algorithm</span>
             <div class="lang-row"><span class="ltag">C++</span><span class="ltag">A*</span></div>
@@ -232,16 +274,15 @@
               <p class="proj-desc">An optimal 8-puzzle solver using A* search with Manhattan distance heuristic. Finds the minimum number of moves from any valid start state to the goal. Demonstrates informed search, priority queues, heuristic design, and state-space representation.</p>
               <div class="proj-footer">
                 <div class="proj-tags"><span class="ptag">C++</span><span class="ptag">A* Search</span><span class="ptag">Heuristics</span><span class="ptag">Priority Queue</span></div>
-                <a href="https://github.com/MohamedK14" target="_blank" class="proj-gh">⌥ GitHub</a>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- 05 -->
-        <div class="proj-item" id="p5">
-          <div class="proj-bar" onclick="toggleP('p5')">
-            <span class="proj-idx">05</span>
+        <!-- 07 -->
+        <div class="proj-item" id="p7">
+          <div class="proj-bar" onclick="toggleP('p7')">
+            <span class="proj-idx">07</span>
             <span class="proj-tname">Sudoku Solver — Backtracking &amp; Recursion</span>
             <span class="proj-type-tag">Algorithm</span>
             <div class="lang-row"><span class="ltag">C++</span></div>
@@ -252,16 +293,15 @@
               <p class="proj-desc">Solves any valid 9×9 Sudoku puzzle using backtracking and recursion. Fills cells one-by-one and backtracks on constraint violations — a clear illustration of constraint satisfaction and depth-first search.</p>
               <div class="proj-footer">
                 <div class="proj-tags"><span class="ptag">C++</span><span class="ptag">Backtracking</span><span class="ptag">Recursion</span><span class="ptag">CSP</span></div>
-                <a href="https://github.com/MohamedK14" target="_blank" class="proj-gh">⌥ GitHub</a>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- 06 -->
-        <div class="proj-item" id="p6">
-          <div class="proj-bar" onclick="toggleP('p6')">
-            <span class="proj-idx">06</span>
+        <!-- 08 -->
+        <div class="proj-item" id="p8">
+          <div class="proj-bar" onclick="toggleP('p8')">
+            <span class="proj-idx">08</span>
             <span class="proj-tname">Sorting Algorithm Benchmark</span>
             <span class="proj-type-tag">Analysis</span>
             <div class="lang-row"><span class="ltag">C++</span></div>
@@ -272,16 +312,15 @@
               <p class="proj-desc">Performance analysis of QuickSort, MergeSort, and BubbleSort across sorted, reverse-sorted, and random datasets of varying sizes. Measures real runtimes and best/average/worst-case complexity — visualizing the gap between O(n²) and O(n log n).</p>
               <div class="proj-footer">
                 <div class="proj-tags"><span class="ptag">C++</span><span class="ptag">QuickSort</span><span class="ptag">MergeSort</span><span class="ptag">BubbleSort</span><span class="ptag">Complexity</span></div>
-                <a href="https://github.com/MohamedK14" target="_blank" class="proj-gh">⌥ GitHub</a>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- 07 -->
-        <div class="proj-item" id="p7">
-          <div class="proj-bar" onclick="toggleP('p7')">
-            <span class="proj-idx">07</span>
+        <!-- 09 -->
+        <div class="proj-item" id="p9">
+          <div class="proj-bar" onclick="toggleP('p9')">
+            <span class="proj-idx">09</span>
             <span class="proj-tname">Banking System Simulation</span>
             <span class="proj-type-tag">OOP</span>
             <div class="lang-row"><span class="ltag">C++</span></div>
@@ -292,16 +331,15 @@
               <p class="proj-desc">Console-based banking system demonstrating OOP: inheritance, polymorphism, and encapsulation. Supports account creation, deposits, withdrawals, and transaction history. Built to bridge classroom OOP theory and real-world software design patterns.</p>
               <div class="proj-footer">
                 <div class="proj-tags"><span class="ptag">C++</span><span class="ptag">OOP</span><span class="ptag">Inheritance</span><span class="ptag">Polymorphism</span></div>
-                <a href="https://github.com/MohamedK14" target="_blank" class="proj-gh">⌥ GitHub</a>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- 08 -->
-        <div class="proj-item" id="p8">
-          <div class="proj-bar" onclick="toggleP('p8')">
-            <span class="proj-idx">08</span>
+        <!-- 10 -->
+        <div class="proj-item" id="p10">
+          <div class="proj-bar" onclick="toggleP('p10')">
+            <span class="proj-idx">10</span>
             <span class="proj-tname">Dynamic Online Store</span>
             <span class="proj-type-tag">Frontend</span>
             <div class="lang-row"><span class="ltag">HTML</span><span class="ltag">CSS</span><span class="ltag">JS</span></div>
@@ -312,16 +350,15 @@
               <p class="proj-desc">Fully interactive online store — browse sections, add to cart, manage orders — with no page reloads. Built with vanilla JavaScript: DOM manipulation, event handling, and local state management with zero frameworks.</p>
               <div class="proj-footer">
                 <div class="proj-tags"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JavaScript</span><span class="ptag">DOM API</span></div>
-                <a href="https://github.com/MohamedK14" target="_blank" class="proj-gh">⌥ GitHub</a>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- 09 -->
-        <div class="proj-item" id="p9">
-          <div class="proj-bar" onclick="toggleP('p9')">
-            <span class="proj-idx">09</span>
+        <!-- 11 -->
+        <div class="proj-item" id="p11">
+          <div class="proj-bar" onclick="toggleP('p11')">
+            <span class="proj-idx">11</span>
             <span class="proj-tname">Infinity Marketplace REST API</span>
             <span class="proj-type-tag">Backend</span>
             <div class="lang-row"><span class="ltag">Node.js</span><span class="ltag">PostgreSQL</span></div>
@@ -332,16 +369,15 @@
               <p class="proj-desc">A full REST API for a marketplace platform with complete CRUD operations for users and products. Implements transaction logic including balance validation and ownership transfer between users, backed by a NeonDB cloud PostgreSQL database and deployed to Render.</p>
               <div class="proj-footer">
                 <div class="proj-tags"><span class="ptag">Node.js</span><span class="ptag">Express</span><span class="ptag">PostgreSQL</span><span class="ptag">NeonDB</span><span class="ptag">Render</span></div>
-                <a href="https://github.com/MohamedK14/HW7-Marketplace" target="_blank" class="proj-gh">⌥ GitHub</a>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- 10 -->
-        <div class="proj-item" id="p10">
-          <div class="proj-bar" onclick="toggleP('p10')">
-            <span class="proj-idx">10</span>
+        <!-- 12 -->
+        <div class="proj-item" id="p12">
+          <div class="proj-bar" onclick="toggleP('p12')">
+            <span class="proj-idx">12</span>
             <span class="proj-tname">GUI Image Puzzle Game</span>
             <span class="proj-type-tag">GUI / Desktop</span>
             <div class="lang-row"><span class="ltag">Python</span><span class="ltag">Tkinter</span></div>
