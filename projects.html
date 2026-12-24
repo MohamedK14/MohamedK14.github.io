@@ -116,6 +116,7 @@
     @media (max-width: 800px) {
       .lang-row, .proj-type-tag { display: none; }
       .proj-item.open .proj-body { max-height: 1000px; }
+      .proj-bar { height: auto; min-height: 64px; padding: 10px 22px; }
     }
   </style>
 </head>
@@ -159,6 +160,27 @@
         <div class="proj-item" id="p1">
           <div class="proj-bar" onclick="toggleP('p1')">
             <span class="proj-idx">01</span>
+            <span class="proj-tname">VITIA Customer Support Portal — Client Course Project</span>
+            <span class="proj-feat">Featured</span>
+            <span class="proj-type-tag">Full Stack / Team</span>
+            <div class="lang-row"><span class="ltag">Node.js</span><span class="ltag">PostgreSQL</span><span class="ltag">JS</span></div>
+            <span class="proj-chev">▾</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-content">
+              <p class="proj-desc">A support portal for a digital health startup, built by a 5-person Agile/Scrum team over five sprints. I was the only full-stack developer, connecting the work of two front-end and two back-end teammates. I led planning throughout and served as Sprint Lead for the last sprint. I designed the PostgreSQL schema and built ticket workflows, file attachments, sign-in token verification, and end-to-end tests.</p>
+              <div class="proj-footer">
+                <div class="proj-tags"><span class="ptag">Agile/Scrum</span><span class="ptag">Node.js</span><span class="ptag">PostgreSQL</span><span class="ptag">Cypress</span><span class="ptag">Cucumber</span></div>
+                <span class="proj-intro" style="font-size:.63rem;margin-bottom:0">Private client repository</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 02 -->
+        <div class="proj-item" id="p2">
+          <div class="proj-bar" onclick="toggleP('p2')">
+            <span class="proj-idx">02</span>
             <span class="proj-tname">Stepwise — Full-Stack Learning Platform</span>
             <span class="proj-feat">Featured</span>
             <span class="proj-type-tag">Full Stack</span>
@@ -176,10 +198,10 @@
           </div>
         </div>
 
-        <!-- 02 -->
-        <div class="proj-item" id="p2">
-          <div class="proj-bar" onclick="toggleP('p2')">
-            <span class="proj-idx">02</span>
+        <!-- 03 -->
+        <div class="proj-item" id="p3">
+          <div class="proj-bar" onclick="toggleP('p3')">
+            <span class="proj-idx">03</span>
             <span class="proj-tname">DSA Lab — Interactive Data Structures Site</span>
             <span class="proj-type-tag">Web / Education</span>
             <div class="lang-row"><span class="ltag">HTML</span><span class="ltag">CSS</span><span class="ltag">JS</span></div>
@@ -196,10 +218,10 @@
           </div>
         </div>
 
-        <!-- 03 -->
-        <div class="proj-item" id="p3">
-          <div class="proj-bar" onclick="toggleP('p3')">
-            <span class="proj-idx">03</span>
+        <!-- 04 -->
+        <div class="proj-item" id="p4">
+          <div class="proj-bar" onclick="toggleP('p4')">
+            <span class="proj-idx">04</span>
             <span class="proj-tname">Real-Time Aircraft Tracking System</span>
             <span class="proj-feat">Featured</span>
             <span class="proj-type-tag">Full Stack</span>
@@ -217,10 +239,10 @@
           </div>
         </div>
 
-        <!-- 04 -->
-        <div class="proj-item" id="p4">
-          <div class="proj-bar" onclick="toggleP('p4')">
-            <span class="proj-idx">04</span>
+        <!-- 05 -->
+        <div class="proj-item" id="p5">
+          <div class="proj-bar" onclick="toggleP('p5')">
+            <span class="proj-idx">05</span>
             <span class="proj-tname">AI Language Practice Web App</span>
             <span class="proj-type-tag">AI / Web</span>
             <div class="lang-row"><span class="ltag">Flask</span><span class="ltag">JS</span><span class="ltag">spaCy</span></div>
@@ -237,10 +259,10 @@
           </div>
         </div>
 
-        <!-- 05 -->
-        <div class="proj-item" id="p5">
-          <div class="proj-bar" onclick="toggleP('p5')">
-            <span class="proj-idx">05</span>
+        <!-- 06 -->
+        <div class="proj-item" id="p6">
+          <div class="proj-bar" onclick="toggleP('p6')">
+            <span class="proj-idx">06</span>
             <span class="proj-tname">Connect Four — Minimax + Alpha-Beta Pruning</span>
             <span class="proj-type-tag">AI / Game</span>
             <div class="lang-row"><span class="ltag">C++</span><span class="ltag">AI</span></div>
@@ -260,10 +282,10 @@
           </div>
         </div>
 
-        <!-- 06 -->
-        <div class="proj-item" id="p6">
-          <div class="proj-bar" onclick="toggleP('p6')">
-            <span class="proj-idx">06</span>
+        <!-- 07 -->
+        <div class="proj-item" id="p7">
+          <div class="proj-bar" onclick="toggleP('p7')">
+            <span class="proj-idx">07</span>
             <span class="proj-tname">3×3 Sliding Puzzle Solver — A* Algorithm</span>
             <span class="proj-type-tag">AI / Algorithm</span>
             <div class="lang-row"><span class="ltag">C++</span><span class="ltag">A*</span></div>
@@ -279,10 +301,10 @@
           </div>
         </div>
 
-        <!-- 07 -->
-        <div class="proj-item" id="p7">
-          <div class="proj-bar" onclick="toggleP('p7')">
-            <span class="proj-idx">07</span>
+        <!-- 08 -->
+        <div class="proj-item" id="p8">
+          <div class="proj-bar" onclick="toggleP('p8')">
+            <span class="proj-idx">08</span>
             <span class="proj-tname">Sudoku Solver — Backtracking &amp; Recursion</span>
             <span class="proj-type-tag">Algorithm</span>
             <div class="lang-row"><span class="ltag">C++</span></div>
@@ -298,10 +320,10 @@
           </div>
         </div>
 
-        <!-- 08 -->
-        <div class="proj-item" id="p8">
-          <div class="proj-bar" onclick="toggleP('p8')">
-            <span class="proj-idx">08</span>
+        <!-- 09 -->
+        <div class="proj-item" id="p9">
+          <div class="proj-bar" onclick="toggleP('p9')">
+            <span class="proj-idx">09</span>
             <span class="proj-tname">Sorting Algorithm Benchmark</span>
             <span class="proj-type-tag">Analysis</span>
             <div class="lang-row"><span class="ltag">C++</span></div>
@@ -317,10 +339,10 @@
           </div>
         </div>
 
-        <!-- 09 -->
-        <div class="proj-item" id="p9">
-          <div class="proj-bar" onclick="toggleP('p9')">
-            <span class="proj-idx">09</span>
+        <!-- 10 -->
+        <div class="proj-item" id="p10">
+          <div class="proj-bar" onclick="toggleP('p10')">
+            <span class="proj-idx">10</span>
             <span class="proj-tname">Banking System Simulation</span>
             <span class="proj-type-tag">OOP</span>
             <div class="lang-row"><span class="ltag">C++</span></div>
@@ -336,10 +358,10 @@
           </div>
         </div>
 
-        <!-- 10 -->
-        <div class="proj-item" id="p10">
-          <div class="proj-bar" onclick="toggleP('p10')">
-            <span class="proj-idx">10</span>
+        <!-- 11 -->
+        <div class="proj-item" id="p11">
+          <div class="proj-bar" onclick="toggleP('p11')">
+            <span class="proj-idx">11</span>
             <span class="proj-tname">Dynamic Online Store</span>
             <span class="proj-type-tag">Frontend</span>
             <div class="lang-row"><span class="ltag">HTML</span><span class="ltag">CSS</span><span class="ltag">JS</span></div>
@@ -355,10 +377,10 @@
           </div>
         </div>
 
-        <!-- 11 -->
-        <div class="proj-item" id="p11">
-          <div class="proj-bar" onclick="toggleP('p11')">
-            <span class="proj-idx">11</span>
+        <!-- 12 -->
+        <div class="proj-item" id="p12">
+          <div class="proj-bar" onclick="toggleP('p12')">
+            <span class="proj-idx">12</span>
             <span class="proj-tname">Infinity Marketplace REST API</span>
             <span class="proj-type-tag">Backend</span>
             <div class="lang-row"><span class="ltag">Node.js</span><span class="ltag">PostgreSQL</span></div>
@@ -374,10 +396,10 @@
           </div>
         </div>
 
-        <!-- 12 -->
-        <div class="proj-item" id="p12">
-          <div class="proj-bar" onclick="toggleP('p12')">
-            <span class="proj-idx">12</span>
+        <!-- 13 -->
+        <div class="proj-item" id="p13">
+          <div class="proj-bar" onclick="toggleP('p13')">
+            <span class="proj-idx">13</span>
             <span class="proj-tname">GUI Image Puzzle Game</span>
             <span class="proj-type-tag">GUI / Desktop</span>
             <div class="lang-row"><span class="ltag">Python</span><span class="ltag">Tkinter</span></div>
